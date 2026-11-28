@@ -29,6 +29,22 @@
 
 ---
 
+## Repository navigation
+
+This repository includes both the **FinRL-X trading framework** and multiple financial-KG / SEC-RAG research tracks. Start with the track you want, rather than treating every research script as one executable pipeline.
+
+| Track | Where to start |
+| --- | --- |
+| FinRL-X application, strategies and backtesting | [`src/`](src/) |
+| **Unified Temporal KG → KGTransformer → 2023 KGC** | [`kgtransformer_kgc/README.md`](kgtransformer_kgc/README.md) |
+| Earlier FinDKG / FinRL 2020 pipeline | [`external/FinDKG-FinRL-Train2020/`](external/FinDKG-FinRL-Train2020/) |
+| SEC-RAG experiments and research | [`sec_rag_drl/`](sec_rag_drl/) and [`rag/scripts/`](rag/scripts/) |
+| Experiment scripts and comparisons | [`experiments/`](experiments/) |
+
+**[Repository structure, version distinctions, and code/data boundaries →](docs/REPOSITORY_GUIDE.md)**
+
+---
+
 ## About
 
 **FinRL-X** is a next-generation, **AI-native** quantitative trading infrastructure that redefines how researchers and practitioners build, test, and deploy algorithmic trading strategies. 
